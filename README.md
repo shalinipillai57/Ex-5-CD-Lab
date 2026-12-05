@@ -19,7 +19,8 @@ To write a YACC program to recognize the grammar anb where n>=10.
 
 int yywrap() { return 1; }
 # OUTPUT
-<img width="1121" height="756" alt="image" src="https://github.com/user-attachments/assets/c15c1cde-7b78-4642-b7dd-39a07471b58c" />
+<img width="1528" height="1029" alt="image" src="https://github.com/user-attachments/assets/4b0d014d-ae1b-4470-94c8-5d589ab69cbc" />
+
 
 
 # RESULT
