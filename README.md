@@ -12,7 +12,16 @@ To write a YACC program to recognize the grammar anb where n>=10.
 6.	Compile the yacc program with yacc compiler to produce output file as y.tab.c. eg $ yacc –d arith_id.y
 7.	Compile these with the C compiler as gcc lex.yy.c y.tab.c
 8.	Enter a string as input and it is identified as valid or invalid.
+
 # PROGRAM:
+%{ #include "y.tab.h" %}
+
+%% a { return A; } b { return B; } \n { return '\n'; } . { return yytext[0]; } %%
+
+int yywrap() { return 1; }
+
 # OUTPUT
+<img width="1528" height="1029" alt="image" src="https://github.com/user-attachments/assets/124b1a0b-c666-48ba-8424-48f65f8dc310" />
+
 # RESULT
 The YACC program to recognize the grammar anb where n>=10 is executed successfully and the output is verified.
